@@ -16,7 +16,7 @@
 	along with this program.  If not, see <https://www.gnu.org/licenses/>.
 */
 
-import { RateLimitOptions, RouteRateLimit } from "./ratelimits";
+import { RateLimitOptions, RouteRateLimit } from "./ratelimits/index";
 
 export class RateLimits {
     enabled: boolean = false;
